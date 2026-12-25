@@ -1,6 +1,6 @@
 # Gcode Viewer
 
-![Gcode Viewer showing a multi-colour print coloured by filament, with shadows and collapsible sidebar sections](docs/screenshot.png)
+![Gcode Viewer showing a drill bit case and its cap coloured by height, with shadows and collapsible sidebar sections](docs/screenshot.png)
 
 A standalone 3D G-code viewer for Linux, written in Rust with egui and wgpu. Open a `.gcode` file and orbit the toolpath, scrub through layers and switch between fast flat lines and lit, shadowed rendering.
 
